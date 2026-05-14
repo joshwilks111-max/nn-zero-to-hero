@@ -1,7 +1,6 @@
 # Lecture 1 — micrograd: building an autograd engine from scratch
 
 **Video:** [The spelled-out intro to neural networks and backpropagation: building micrograd](https://www.youtube.com/watch?v=VMj-3S1tku0)
-*(sanity-check the URL when you start — Karpathy occasionally re-pins.)*
 
 ## Pre-lecture prep
 

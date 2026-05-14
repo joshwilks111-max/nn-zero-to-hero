@@ -1,7 +1,6 @@
 # Lecture 4 — makemore pt 3: activations, gradients, BatchNorm
 
 **Video:** [Building makemore Part 3: Activations & Gradients, BatchNorm](https://www.youtube.com/watch?v=P6sfmUTpUmc)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 

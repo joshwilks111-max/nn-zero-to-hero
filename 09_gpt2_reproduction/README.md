@@ -1,7 +1,6 @@
 # Lecture 9 — Let's reproduce GPT-2 (124M)
 
 **Video:** [Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 

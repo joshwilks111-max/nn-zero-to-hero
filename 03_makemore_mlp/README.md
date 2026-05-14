@@ -1,7 +1,6 @@
 # Lecture 3 — makemore pt 2: MLP (Bengio 2003)
 
 **Video:** [Building makemore Part 2: MLP](https://www.youtube.com/watch?v=TCH_1BHY58I)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 

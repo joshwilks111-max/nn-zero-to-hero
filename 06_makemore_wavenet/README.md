@@ -1,7 +1,6 @@
 # Lecture 6 — makemore pt 5: WaveNet-style architecture
 
 **Video:** [Building makemore Part 5: Building a WaveNet](https://www.youtube.com/watch?v=t3YJ5hKiMQ0)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 

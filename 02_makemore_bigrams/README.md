@@ -1,7 +1,6 @@
 # Lecture 2 — makemore pt 1: bigram language model
 
 **Video:** [The spelled-out intro to language modeling: building makemore](https://www.youtube.com/watch?v=PaCmpygFfXo)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 

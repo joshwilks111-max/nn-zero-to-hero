@@ -1,7 +1,6 @@
 # Lecture 5 — makemore pt 4: becoming a backprop ninja
 
 **Video:** [Building makemore Part 4: Becoming a Backprop Ninja](https://www.youtube.com/watch?v=q8SA3rM6ckI)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 

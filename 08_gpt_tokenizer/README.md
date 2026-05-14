@@ -1,7 +1,6 @@
 # Lecture 8 — Let's build the GPT tokenizer
 
 **Video:** [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 

@@ -1,7 +1,6 @@
 # Lecture 7 — Let's build GPT from scratch
 
 **Video:** [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY)
-*(sanity-check the URL when you start.)*
 
 ## Pre-lecture prep
 
